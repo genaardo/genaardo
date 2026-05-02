@@ -20,7 +20,7 @@ Homebridge plugin for LetPot automatic plant watering systems — brings ISE05/I
 ### Worth checking out
 
 **[OpenOats](https://github.com/yazinsai/OpenOats)** `Swift`  
-iOS/macOS app for batch audio recording with automated transcription and tagging.
+macOS app for meeting recording.
 
 **[Tronbyt](https://github.com/tronbyt/server)** `Go`  
 Local re-imagining of the Tidbyt ecosystem.
