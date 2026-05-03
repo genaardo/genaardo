@@ -2,7 +2,7 @@
 
 # Gena
 
-Love Mac, home automation, open source and smart hardware.
+Tinkering with Mac, home automation, open source, and smart hardware.
 
 [@genaardo](https://x.com/genaardo)
 
