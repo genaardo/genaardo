@@ -19,9 +19,6 @@ Homebridge plugin for LetPot automatic plant watering systems — brings ISE05/I
 
 ### Worth checking out
 
-**[OpenOats](https://github.com/yazinsai/OpenOats)** `Swift`  
-macOS app for meeting recording.
-
 **[Tronbyt](https://github.com/tronbyt/server)** `Go`  
 Local re-imagining of the Tidbyt ecosystem.
 
